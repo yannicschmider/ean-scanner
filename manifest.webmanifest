@@ -1,6 +1,6 @@
 {
   "name": "EAN-13 Scanner",
-  "short_name": "EAN Scan",
+  "short_name": "EAN Scanner Schlauchpool",
   "description": "Scannt EAN-13-Codes mit der Kamera und zeigt sie als flachen, gut lesbaren Barcode an.",
   "start_url": "./",
   "scope": "./",
