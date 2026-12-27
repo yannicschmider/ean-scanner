@@ -1,4 +1,4 @@
-const CACHE = "ean-scanner-v1";
+const CACHE = "ean-scanner-v2";
 const FILES = ["./", "index.html", "style.css", "app.js", "ean13.js", "manifest.webmanifest",
   "vendor/zxing-reader.js", "vendor/zxing_reader.wasm",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
